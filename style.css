@@ -1,0 +1,91 @@
+ body {
+  margin: 0;
+  font-family: Arial;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.quiz-container {
+  width: 400px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+h1 {
+  text-align: center;
+  color: black;
+}
+#progress {
+  text-align: center;
+  margin-bottom: 10px;
+  color: gray;
+}
+.question {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: black;
+}
+.option {
+  display: block;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.option:hover {
+  background: #f2f2f2;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.result {
+  text-align: center;
+  margin-top: 10px;
+  font-weight: bold;
+}
+/* ========== */
+body {
+  font-family: Arial;
+  background-color: black;
+  margin: 0;
+}
+/* LOGIN BOX */
+.auth-container {
+  width: 350px;
+  margin: 100px auto;
+  background: white;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+.auth-container input {
+  width: 300px;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+/* QUIZ BOX */
+.quiz-container {
+  width: 400px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  width: 150px;
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
